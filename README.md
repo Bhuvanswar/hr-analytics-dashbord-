@@ -45,6 +45,7 @@ Refresh Data (if needed): If the source data is not embedded, you may need to up
 The dashboard provides an intuitive, interactive interface for exploring various HR domains.
 
 Here is a snapshot of the primary dashboard view:
+[Dashboard](Dashboard.png)
 
 # Data Model 🗄️
 (Optional: Briefly describe your data model if it's complex or a key feature.)
